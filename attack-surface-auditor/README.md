@@ -24,9 +24,20 @@ pip install requests
 
 ## Run the auditor
 
+## Setup
+
+From the project folder, create and activate a virtual environment:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install requests
+```
+
+## Run the auditor
+
 ```bash
 python auditor.py
 ```
 
-Enter the URL of a server you own or have permission to test.
-The auditor saves the results to `audit_report.txt`.
+Enter the URL of a server you own or have permission to test. The auditor saves the results to `audit_report.txt`.
