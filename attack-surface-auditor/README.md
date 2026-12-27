@@ -13,8 +13,6 @@ a fix, and saves the results to `audit_report.txt`.
 | Both headers set correctly | 0 |
  
 
-## Run the auditor
-
 ## Setup
 
 From the project folder, create and activate a virtual environment:
@@ -24,6 +22,7 @@ python3 -m venv .venv
 source .venv/bin/activate
 pip install requests
 ```
+
 
 ## Run the auditor
 
