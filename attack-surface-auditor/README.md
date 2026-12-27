@@ -12,15 +12,6 @@ a fix, and saves the results to `audit_report.txt`.
 | Incorrect X-Content-Type-Options | 1 Low |
 | Both headers set correctly | 0 |
  
-## Setup
-
-From the project folder, create and activate a virtual environment:
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-pip install requests
-```
 
 ## Run the auditor
 
