@@ -1,0 +1,10 @@
+--- Audit Summary ---
+Total findings: 2
+
+X-Content-Type-Options - Low
+Recommendation: Set X-Content-Type-Options to nosniff.
+
+Content-Security-Policy - Medium
+Recommendation: Define which sources the browser can load.
+
+Medium findings: 1
